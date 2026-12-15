@@ -118,59 +118,48 @@ body.sunlit .release-copy h3,body.sunlit .bio-copy h3,body.sunlit .club-banner h
 body.sunlit .release-copy p,body.sunlit .bio-copy p,body.sunlit .club-banner p,body.sunlit .tour-head p,body.sunlit .press-head p,body.sunlit .studio-hero p,body.sunlit .club-prompts ol{color:#675643}
 @media(max-width:650px){.sample-heading{align-items:flex-start;flex-direction:column}.sample-release,.sample-bio{grid-template-columns:1fr}.release-cover{max-width:180px}.bio-portrait{max-width:185px}.club-columns{grid-template-columns:1fr}.club-book{margin:12px auto}.tour-row{grid-template-columns:52px 1fr}.tour-type{grid-column:2}.press-grid{grid-template-columns:1fr}.studio-books{grid-template-columns:1fr}.studio-books>div{min-height:90px}}
 
-/* Cinematic first-visit entrance */
-.intro-scene{position:fixed;inset:0;z-index:1000;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 44%,#39251b 0%,#160e0c 48%,#070605 100%);perspective:1400px;opacity:1;visibility:visible;transition:opacity .9s ease,visibility .9s}
+/* Cinematic literary grand entrance */
+.intro-scene{position:fixed;inset:0;z-index:1000;overflow:hidden;background:#090706;perspective:1100px;opacity:1;visibility:visible;transition:opacity .9s ease,visibility .9s}
 .intro-scene.is-leaving{opacity:0;visibility:hidden;pointer-events:none}
-.intro-room{position:absolute;inset:0;background:repeating-linear-gradient(90deg,transparent 0 8%,#c19a5920 8.1% 8.25%,transparent 8.4% 16%),linear-gradient(180deg,#120d0c,#3a2418 52%,#100a08);opacity:.8}
-.intro-room:before{content:"";position:absolute;inset:8% 7%;border:1px solid #c9a56835;box-shadow:inset 0 0 100px #000b,0 0 80px #0009;background:repeating-linear-gradient(90deg,#211510 0 5%,#69452a 5.2% 5.6%,#1a100d 5.8% 11%)}
-.intro-glow{position:absolute;width:min(65vw,700px);aspect-ratio:1;border-radius:50%;background:#d1a45a22;filter:blur(55px);top:20%;left:50%;transform:translateX(-50%);animation:introPulse 3.5s ease-in-out infinite alternate}
-.intro-doorway{position:relative;width:min(82vw,620px);height:min(74vh,570px);min-height:390px;transform-style:preserve-3d;filter:drop-shadow(0 25px 45px #000c)}
-.intro-frame{position:absolute;inset:0;border:12px solid #4a2d1b;outline:2px solid #b58a4e;outline-offset:-17px;box-shadow:inset 0 0 0 5px #120b08,0 0 0 2px #120b08;background:linear-gradient(90deg,#140d0a,#24140f 50%,#140d0a);transform:translateZ(-12px)}
-.intro-door{position:absolute;top:10px;bottom:10px;width:50%;transform-style:preserve-3d;background:linear-gradient(90deg,#160c0b,#48231e 18%,#2b1714 50%,#5b3325 94%,#1a0e0c);border:2px solid #a77e49;box-shadow:inset 0 0 0 7px #1b100d,inset 0 0 0 9px #c29a5b55;transition:transform 1.8s cubic-bezier(.2,.7,.15,1)}
-.intro-door:before{content:"";position:absolute;inset:7% 10%;border:2px solid #b28a51;box-shadow:inset 0 0 0 5px #1a100d,inset 0 0 0 6px #b28a5144}
-.intro-door:after{content:"";position:absolute;inset:12% 16%;border:1px solid #b28a5155}
-.intro-door.left{left:0;transform-origin:left center}
-.intro-door.right{right:0;transform-origin:right center}
-.intro-lock{position:absolute;z-index:4;left:50%;top:50%;width:78px;height:78px;transform:translate(-50%,-50%);border-radius:50%;display:grid;place-items:center;color:#e7c98d;font:28px var(--serif);background:radial-gradient(circle,#5b3a20,#1c100c 70%);border:2px solid #c7a66a;box-shadow:0 0 30px #d6ad6540;transition:opacity .3s,transform .8s}
-.intro-door.left .intro-medallion{position:absolute;inset:25% 18% 25% 18%;border:1px solid #c19a5b77;display:grid;place-items:center;color:#d9bd83;font:italic 24px var(--serif);letter-spacing:.1em}
-.intro-door.right .intro-medallion{position:absolute;inset:25% 18% 25% 18%;border:1px solid #c19a5b77;display:grid;place-items:center;color:#d9bd83;font:italic 24px var(--serif);letter-spacing:.1em}
-.intro-book{position:absolute;z-index:2;left:50%;top:52%;width:min(38vw,250px);height:min(48vh,320px);min-height:210px;transform:translate(-50%,-50%) translateZ(-90px) scale(.65);opacity:0;transform-style:preserve-3d;transition:opacity .5s,transform 1.2s cubic-bezier(.2,.7,.2,1)}
-.intro-book-cover{position:absolute;inset:0;background:linear-gradient(100deg,#1b0d10,#74353a 18%,#32151a 78%,#170b0e);border:2px solid #c5a365;box-shadow:14px 18px 30px #000c,inset 0 0 0 8px #ffffff0a;transform-origin:left center;transform-style:preserve-3d;display:flex;flex-direction:column;justify-content:space-around;align-items:center;text-align:center;padding:20px;color:#f0dfbd;transition:transform 1.4s cubic-bezier(.2,.7,.2,1)}
-.intro-book-cover:before{content:"";position:absolute;inset:9px;border:1px solid #d8b97988}
-.intro-book-cover span{font-size:8px;letter-spacing:.25em}
-.intro-book-cover strong{font:500 clamp(25px,4vw,38px)/.95 var(--serif);letter-spacing:.04em}
-.intro-book-cover em{font:italic 15px var(--serif);color:#e2c68c}
-.intro-book-pages{position:absolute;inset:4px 0 4px 8px;background:repeating-linear-gradient(0deg,#f1e4ca 0 2px,#d4c2a1 3px 4px);transform:translateZ(-5px);box-shadow:4px 5px 12px #0009}
-.intro-caption{position:absolute;left:20px;right:20px;bottom:8%;text-align:center;opacity:0;transform:translateY(12px);transition:opacity .7s,transform .7s}
-.intro-caption strong{display:block;color:#e5c88f;font:italic 500 clamp(26px,4vw,42px) var(--serif);letter-spacing:.12em;text-transform:uppercase;text-shadow:0 3px 20px #000}
-.intro-caption span{display:block;margin-top:9px;color:#c8b69c;font-size:9px;letter-spacing:.28em;text-transform:uppercase}
-.intro-skip{position:absolute;z-index:8;right:clamp(16px,4vw,42px);top:clamp(16px,4vw,34px);border:1px solid #c7a66a88;background:#100b09aa;color:#e8d4ac;padding:11px 16px;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
-.intro-progress{position:absolute;left:50%;bottom:28px;transform:translateX(-50%);width:100px;height:2px;background:#ffffff25;overflow:hidden}
+.intro-skip{position:absolute;z-index:20;right:clamp(16px,4vw,42px);top:clamp(16px,4vw,34px);border:1px solid #c7a66a88;background:#100b09c9;color:#e8d4ac;padding:11px 16px;font-size:9px;letter-spacing:.18em;text-transform:uppercase}
+.intro-corridor{position:absolute;inset:-8%;transform-style:preserve-3d;transform:translateZ(0) scale(1)}
+.intro-backwall{position:absolute;left:37%;right:37%;top:8%;bottom:22%;background:radial-gradient(ellipse at 50% 45%,#d6b16c 0,#76502e 14%,#241710 45%,#0a0807 78%);box-shadow:0 0 90px #d6a95a38}
+.intro-side{position:absolute;top:0;bottom:0;width:48%;background:linear-gradient(90deg,#080605 0%,#21140f 22%,#4a3020 49%,#1c120e 88%,#080605 100%);border-top:12px solid #4b321e;border-bottom:16px solid #24150e;box-shadow:inset 0 0 70px #000c}
+.intro-side.left{left:-2%;clip-path:polygon(0 0,100% 16%,100% 84%,0 100%)}
+.intro-side.right{right:-2%;transform:scaleX(-1);clip-path:polygon(0 16%,100% 0,100% 100%,0 84%)}
+.intro-shelf{position:absolute;inset:8% 5% 12%;opacity:.96;background:repeating-linear-gradient(180deg,transparent 0 17%,#9b7040 17.2% 18.1%,#100b09 18.4% 19.4%),repeating-linear-gradient(90deg,#261610 0 3.4%,#74452b 3.6% 4.2%,#3a2118 4.4% 7.4%,#17100d 7.6% 9.2%,#8c5b36 9.4% 10%,#291711 10.2% 13.4%);box-shadow:inset 0 0 45px #000b}
+.intro-side.left .intro-shelf{transform:skewY(7deg)}.intro-side.right .intro-shelf{transform:skewY(-7deg)}
+.intro-ceiling{position:absolute;left:15%;right:15%;top:-12%;height:50%;background:linear-gradient(180deg,#080605,#2d1c13 60%,#090706);clip-path:polygon(0 0,100% 0,68% 100%,32% 100%);border-bottom:2px solid #a47a45}
+.intro-ceiling:after{content:"";position:absolute;left:50%;top:38%;width:8px;height:8px;border-radius:50%;background:#f0d59b;box-shadow:0 0 18px 8px #d6a85c,0 0 90px 45px #d6a85c55}
+.intro-floor{position:absolute;left:8%;right:8%;bottom:-18%;height:57%;background:repeating-linear-gradient(90deg,transparent 0 24.5%,#c19a5940 24.8% 25%,transparent 25.3% 49.5%),linear-gradient(180deg,#2b1b12,#100a08 72%);clip-path:polygon(36% 0,64% 0,100% 100%,0 100%);border-top:2px solid #a77d47;box-shadow:inset 0 20px 50px #0009}
+.intro-runner{position:absolute;left:35%;right:35%;bottom:-6%;height:52%;background:linear-gradient(180deg,#8b663b33,#c2a06a20,#1b100c);clip-path:polygon(46% 0,54% 0,100% 100%,0 100%);filter:blur(1px)}
+.intro-arch{position:absolute;left:36%;right:36%;top:8%;bottom:20%;border:5px solid #8e673b;outline:1px solid #d5b477;outline-offset:-12px;box-shadow:0 0 0 16px #130c09,0 0 50px #c49a5733,inset 0 0 45px #d4ad6433}
+.intro-end-plaque{position:absolute;left:50%;top:43%;width:min(56vw,560px);transform:translate(-50%,-50%) scale(.65);text-align:center;padding:clamp(20px,4vw,38px);border:1px solid #c8a76b;background:linear-gradient(145deg,#261810ef,#0b0807f2);box-shadow:0 20px 70px #000c,inset 0 0 0 6px #ffffff08;opacity:0;transition:opacity 1s,transform 1.5s cubic-bezier(.2,.7,.2,1)}
+.intro-end-plaque:before{content:"";position:absolute;inset:8px;border:1px solid #c8a76b55;pointer-events:none}
+.intro-end-plaque .intro-monogram{font:italic 24px var(--serif);color:#d7b879;letter-spacing:.2em}
+.intro-end-plaque strong{display:block;margin:12px 0 7px;color:#f1dfbd;font:500 clamp(26px,5vw,54px)/.95 var(--serif);letter-spacing:.11em;text-transform:uppercase;text-shadow:0 3px 22px #000}
+.intro-end-plaque span{display:block;color:#c7ad85;font-size:8px;letter-spacing:.28em;text-transform:uppercase}
+.intro-caption{position:absolute;left:20px;right:20px;bottom:7%;text-align:center;opacity:0;transform:translateY(12px);transition:opacity .8s,transform .8s}
+.intro-caption strong{display:block;color:#e5c88f;font:italic 500 clamp(25px,4vw,40px) var(--serif);letter-spacing:.12em;text-shadow:0 3px 20px #000}
+.intro-caption span{display:block;margin-top:8px;color:#c8b69c;font-size:9px;letter-spacing:.28em;text-transform:uppercase}
+.intro-progress{position:absolute;left:50%;bottom:25px;transform:translateX(-50%);width:110px;height:2px;background:#ffffff25;overflow:hidden}
 .intro-progress:after{content:"";display:block;width:100%;height:100%;background:#d2b274;transform:scaleX(0);transform-origin:left;animation:introProgress 6.2s linear forwards}
-.intro-scene.doors-open .intro-door.left{transform:rotateY(-102deg)}
-.intro-scene.doors-open .intro-door.right{transform:rotateY(102deg)}
-.intro-scene.doors-open .intro-lock{opacity:0;transform:translate(-50%,-50%) scale(.4) rotate(80deg)}
-.intro-scene.book-reveal .intro-book{opacity:1;transform:translate(-50%,-50%) translateZ(0) scale(1)}
-.intro-scene.book-open .intro-book-cover{transform:rotateY(-145deg)}
+.intro-scene.travel .intro-corridor{animation:libraryTravel 5.7s cubic-bezier(.2,.65,.25,1) both}
+.intro-scene.reveal .intro-end-plaque{opacity:1;transform:translate(-50%,-50%) scale(1)}
 .intro-scene.show-title .intro-caption{opacity:1;transform:translateY(0)}
-@keyframes introPulse{to{opacity:.55;transform:translateX(-50%) scale(1.16)}}
+@keyframes libraryTravel{0%{transform:scale(1);filter:brightness(.48)}25%{filter:brightness(.72)}70%{transform:scale(1.28);filter:brightness(1.05)}100%{transform:scale(1.48);filter:brightness(1.15)}}
 @keyframes introProgress{to{transform:scaleX(1)}}
-@media(max-width:600px){.intro-doorway{width:88vw;height:62vh;min-height:330px}.intro-lock{width:62px;height:62px}.intro-book{width:48vw;height:36vh;min-height:190px}.intro-caption{bottom:9%}.intro-door:before{inset:8% 7%}.intro-door:after{inset:14% 12%}}
-@media(prefers-reduced-motion:reduce){.intro-scene,.intro-door,.intro-book,.intro-book-cover,.intro-caption{transition:none!important}.intro-progress:after{animation:none;transform:scaleX(1)}}
-
+@media(max-width:650px){.intro-side{width:56%}.intro-side.left{clip-path:polygon(0 0,100% 20%,100% 80%,0 100%)}.intro-side.right{clip-path:polygon(0 20%,100% 0,100% 100%,0 80%)}.intro-arch{left:28%;right:28%;top:14%;bottom:24%}.intro-end-plaque{width:72vw;top:46%}.intro-caption{bottom:9%}}
+@media(prefers-reduced-motion:reduce){.intro-corridor{animation:none!important}.intro-end-plaque,.intro-caption{transition:none!important}.intro-progress:after{animation:none;transform:scaleX(1)}}
 </style></head>
 <body>
-<div class="intro-scene" id="introScene" aria-label="Read Between the Spines opening sequence">
+<div class="intro-scene" id="introScene" aria-label="A cinematic journey through the Read Between the Spines library">
 <button class="intro-skip" id="introSkip" type="button">Skip intro ↗</button>
-<div class="intro-room"></div><div class="intro-glow"></div>
-<div class="intro-doorway" aria-hidden="true"><div class="intro-frame"></div>
-<div class="intro-door left"><div class="intro-medallion">R<span style="font-size:12px">✦</span>B</div></div>
-<div class="intro-door right"><div class="intro-medallion">THE<br>AUTHOR<br>EXPERIENCE</div></div>
-<div class="intro-lock">✦</div>
-<div class="intro-book"><div class="intro-book-pages"></div><div class="intro-book-cover"><span>THE AUTHOR EXPERIENCE</span><strong>READ<br>BETWEEN<br>THE SPINES</strong><em>Every story deserves its moment.</em><span>✦ &nbsp; ✦ &nbsp; ✦</span></div></div>
-</div>
-<div class="intro-caption"><strong>Read Between the Spines</strong><span>A world built around your words</span></div><div class="intro-progress"></div></div>
-
+<div class="intro-corridor" aria-hidden="true"><div class="intro-ceiling"></div><div class="intro-backwall"></div>
+<div class="intro-side left"><div class="intro-shelf"></div></div><div class="intro-side right"><div class="intro-shelf"></div></div>
+<div class="intro-floor"></div><div class="intro-runner"></div><div class="intro-arch"></div>
+<div class="intro-end-plaque"><div class="intro-monogram">R ✦ B</div><strong>Read Between<br>the Spines</strong><span>The Author Promotion Experience</span></div></div>
+<div class="intro-caption"><strong>Every story deserves its moment.</strong><span>Enter a world built around your words</span></div><div class="intro-progress"></div></div>
 <header class="topbar"><div class="brand">✦ Read Between the Spines</div><div class="top-actions"><button class="quiet-btn" id="backLibraryBtn" hidden>← Back to Library</button><button class="quiet-btn" id="themeBtn">☼ Sunlit room</button><button class="quiet-btn" id="soundBtn">♫ Ambience: off</button><button class="quiet-btn" id="qrBtn">QR journey</button></div></header>
 <section class="hero"><div class="eyebrow">THE AUTHOR PROMOTION EXPERIENCE</div><h1>Your stories deserve<br>more than a book cover.</h1><p class="sub">A sophisticated digital platform designed to help authors promote their work, elevate their presence, and turn every release into an experience.</p><div class="studio-mark">AUTHOR BRANDING · BOOK PROMOTION · PRESS &amp; TOUR</div></section>
 <main class="library-shell" id="homeView"><section class="library"><div class="shelf-heading"><span>THE AUTHOR EXPERIENCE · EST. MMXXVI</span><strong id="shelfAuthor">The Library of A. Wren</strong><span>EXPLORE WHAT YOUR AUTHOR HUB CAN DO</span></div>
@@ -243,24 +232,18 @@ document.getElementById('soundBtn').addEventListener('click',async()=>{try{const
 </script>
 <script>
 (function(){
- const scene=document.getElementById('introScene');
- if(!scene)return;
- const skip=document.getElementById('introSkip');
- const key='rbs-intro-seen-v1';
- let timers=[];
+ const scene=document.getElementById('introScene');if(!scene)return;
+ const skip=document.getElementById('introSkip');const key='rbs-intro-seen-v2';let timers=[];
  const clear=()=>{timers.forEach(clearTimeout);timers=[]};
  const finish=()=>{clear();scene.classList.add('is-leaving');try{sessionStorage.setItem(key,'1')}catch(e){};setTimeout(()=>scene.remove(),950)};
- const alreadySeen=(()=>{try{return sessionStorage.getItem(key)==='1'}catch(e){return false}})();
- const featureRoute=/^#feature-\d+$/.test(location.hash);
- if(alreadySeen||featureRoute){scene.remove();return}
+ const seen=(()=>{try{return sessionStorage.getItem(key)==='1'}catch(e){return false}})();
+ if(seen||/^#feature-\d+$/.test(location.hash)){scene.remove();return}
  skip.addEventListener('click',finish);
  const reduced=window.matchMedia&&window.matchMedia('(prefers-reduced-motion: reduce)').matches;
- if(reduced){timers.push(setTimeout(finish,900));return}
- timers.push(setTimeout(()=>scene.classList.add('doors-open'),900));
- timers.push(setTimeout(()=>scene.classList.add('book-reveal'),2600));
- timers.push(setTimeout(()=>scene.classList.add('book-open'),3500));
- timers.push(setTimeout(()=>scene.classList.add('show-title'),4700));
- timers.push(setTimeout(finish,6500));
-})();
-</script>
+ if(reduced){scene.classList.add('reveal','show-title');timers.push(setTimeout(finish,1400));return}
+ timers.push(setTimeout(()=>scene.classList.add('travel'),100));
+ timers.push(setTimeout(()=>scene.classList.add('reveal'),4300));
+ timers.push(setTimeout(()=>scene.classList.add('show-title'),5100));
+ timers.push(setTimeout(finish,6700));
+})();</script>
 </body></html>
